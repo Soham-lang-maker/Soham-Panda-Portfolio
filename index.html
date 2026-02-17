@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soham Kumar Panda | Portfolio</title>
+    <meta name="description"
+        content="Portfolio of Soham Kumar Panda - B.Tech Computer Science Student, Python Enthusiast, and Creative Editor.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Cursor Glow Effect -->
+    <div class="cursor-glow"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#hero" class="logo">Soham<span class="accent-dot">.</span></a>
+            <ul class="nav-links">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#certifications" class="nav-link">Certification</a></li>
+                <li><a href="#contact" class="nav-link btn-contact">Contact Me</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <canvas id="hero-canvas"></canvas>
+        <div class="container hero-content">
+            <p class="greeting fade-in-up">Hello, I'm</p>
+            <h1 class="hero-name fade-in-up delay-1">Soham Kumar Panda</h1>
+            <div class="typing-container fade-in-up delay-2">
+                <span class="static-text">I am a </span>
+                <span class="dynamic-text"></span>
+            </div>
+            <div class="hero-buttons fade-in-up delay-3">
+                <a href="#contact" class="btn btn-primary">Contact Me</a>
+                <!-- Placeholder for Resume Link -->
+                <a href="#" class="btn btn-outline" onclick="alert('Resume coming soon!')">View Resume</a>
+            </div>
+            <div class="social-icons fade-in-up delay-4">
+                <a href="https://www.instagram.com/sohampanda" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.linkedin.com/in/soham-panda-91a79430b" target="_blank"><i
+                        class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+        <a href="#about" class="scroll-down">
+            <i class="fas fa-chevron-down"></i>
+        </a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <h2 class="section-title" data-scroll>About <span>Me</span></h2>
+            <div class="about-content glass-card" data-scroll>
+                <div class="about-text">
+                    <p>I am a creative and motivated individual with a strong interest in <strong>video editing</strong>
+                        and <strong>Python programming</strong>. I enjoy learning new skills and continuously improving
+                        myself.</p>
+                    <p>I am a good listener, supportive team member, and always ready to help others perform better. I
+                        am passionate about growth, creativity, and building my skills through new challenges.</p>
+
+                    <div class="personal-details">
+                        <div class="detail-item">
+                            <i class="fas fa-user-graduate"></i>
+                            <span>B.Tech CS Student</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Berhampur, Odisha, India</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>sohampandaskp2@gamil.com</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills-section">
+        <div class="container">
+            <h2 class="section-title" data-scroll>My <span>Skills</span></h2>
+            <div class="skills-grid">
+                <!-- Technical Skills -->
+                <div class="skills-category glass-card" data-scroll>
+                    <h3>Technical</h3>
+                    <div class="skill-bar">
+                        <div class="info">
+                            <p>Python</p>
+                            <span class="percentage">85%</span>
+                        </div>
+                        <div class="bar">
+                            <span class="progress" style="width: 85%"></span>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="info">
+                            <p>C++</p>
+                            <span class="percentage">80%</span>
+                        </div>
+                        <div class="bar">
+                            <span class="progress" style="width: 80%"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Creative & Soft Skills -->
+                <div class="skills-category glass-card" data-scroll>
+                    <h3>Creative & Productivity</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Video Editing (CapCut, VN)</span>
+                        <span class="skill-tag">Photo Editing</span>
+                        <span class="skill-tag">Poster Design</span>
+                        <span class="skill-tag">Data Entry</span>
+                        <span class="skill-tag">MS Office</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Timeline -->
+    <section id="education" class="section education-section">
+        <div class="container">
+            <h2 class="section-title" data-scroll>Education <span>Journey</span></h2>
+            <div class="timeline">
+                <div class="timeline-item" data-scroll>
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2024 – Present</div>
+                    <div class="timeline-content glass-card">
+                        <h3>B.Tech in Computer Science</h3>
+                        <p>NIST University, Berhampur</p>
+                        <p class="timeline-desc">Pursuing comprehensive studies in Computer Science, focusing on
+                            programming and software development.</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-scroll>
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2022 – 2024</div>
+                    <div class="timeline-content glass-card">
+                        <h3>12th (Science)</h3>
+                        <p>Gyana Vikash English Medium School</p>
+                        <p class="timeline-desc">Completed higher secondary education with a focus on science and
+                            mathematics.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="section certifications-section">
+        <div class="container">
+            <h2 class="section-title" data-scroll>Certifications & <span>Internships</span></h2>
+            <div class="cert-grid">
+                <div class="cert-card glass-card" data-scroll>
+                    <div class="cert-icon"><i class="fas fa-certificate"></i></div>
+                    <h3>C++ Certification</h3>
+                    <p class="cert-date">August 2025</p>
+                    <p>Advanced mastery of C++ programming concepts and application development.</p>
+                </div>
+                <div class="cert-card glass-card" data-scroll>
+                    <div class="cert-icon"><i class="fas fa-laptop-code"></i></div>
+                    <h3>Internship in C++</h3>
+                    <p class="cert-date">Summer 2025</p>
+                    <p>Practical experience in software development using C++ in a professional environment.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <h2 class="section-title" data-scroll>Get In <span>Touch</span></h2>
+            <div class="contact-wrapper glass-card" data-scroll>
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <p>Feel free to reach out for collaborations or just a friendly hello!</p>
+
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="icon-box"><i class="fas fa-phone-alt"></i></div>
+                            <div class="info-text">
+                                <span>Phone</span>
+                                <p>09974044574</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="icon-box"><i class="fas fa-envelope"></i></div>
+                            <div class="info-text">
+                                <span>Email</span>
+                                <p>sohampandaskp2@gamil.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="icon-box"><i class="fas fa-map-marker-alt"></i></div>
+                            <div class="info-text">
+                                <span>Location</span>
+                                <p>Berhampur, Odisha, India</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links-big">
+                        <a href="https://www.instagram.com/sohampanda" target="_blank" class="social-btn instagram"><i
+                                class="fab fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com/in/soham-panda-91a79430b" target="_blank"
+                            class="social-btn linkedin"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" required placeholder=" ">
+                        <label for="name">Your Name</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" required placeholder=" ">
+                        <label for="email">Your Email</label>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="4" required placeholder=" "></textarea>
+                        <label for="message">Your Message</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Send Message <i
+                            class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Soham Kumar Panda. All rights reserved.</p>
+            <div class="footer-socials">
+                <a href="https://www.instagram.com/sohampanda" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.linkedin.com/in/soham-panda-91a79430b" target="_blank"><i
+                        class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ChatBot Widget -->
+    <button class="chatbot-toggler">
+        <span class="fas fa-comment-dots"></span>
+        <span class="fas fa-times"></span>
+    </button>
+    <div class="chatbot">
+        <header>
+            <h2>ChatBot</h2>
+            <span class="close-btn fas fa-times"></span>
+        </header>
+        <ul class="chatbox">
+            <li class="chat incoming">
+                <span class="fas fa-robot"></span>
+                <p>Hi there! I'm Soham's virtual assistant. How can I help you today?</p>
+            </li>
+        </ul>
+        <div class="chat-input">
+            <textarea placeholder="Enter a message..." spellcheck="false" required></textarea>
+            <span id="send-btn" class="fas fa-paper-plane"></span>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <!-- Optional for extra effects, but we will use custom JS observer -->
+    <script src="script.js"></script>
+</body>
+
+</html>
